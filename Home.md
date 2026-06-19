@@ -1,5 +1,3 @@
-# Home
-
 ## Introduction
 
 monoblogger is a framework for building custom Blogger (Blogspot) templates with a modern developer workflow. Instead of editing one large XML file by hand, you work in a small project: split HTML views, a Tailwind stylesheet, and a JSON file for static values. A single build step compiles everything into `dist/index.xml`, ready to upload as your blog theme.
