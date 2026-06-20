@@ -78,8 +78,8 @@ At this point you should see the following blog:
 Hooray, everything is working! But that's just the essentials. When you're ready to go deeper, jump into the next section.
 
 <p align="center">
-  <a href="Home"><b></b></a>
+  <span><b>← [[Home]]</b>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="Build-Pipeline"><b>[[Views]]</b></a>
+ <b>[[Views]] →</b></span>
 </p>
 
