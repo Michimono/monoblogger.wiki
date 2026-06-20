@@ -80,6 +80,8 @@ At this point you should see the following blog:
 
 At the bottom you will see a section where all orphaned widgets are placed together. Before continuing, we recommend you delete them by going to the `Layout` tab in the left-hand side. Just delete all widgets inside the `Cleanup` section.
 
+---
+
 Hooray, everything is working! But that's just the essentials. When you're ready to dig deeper, jump into the next section.
 
 <p align="center">
