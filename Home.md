@@ -69,13 +69,18 @@ Once you have built your template, you are ready to deploy it to your blogger pa
 3. Click on the downward arrow right next to the **CUSTOMIZE** button
 4. Select **Restore** and upload the generated `index.xml` file in the `dist` folder.
 
+> [!IMPORTANT]
+> Remember that the `index.xml` file you have to upload is the one inside the `dist` folder!
+
 At this point you should see the following blog:
 
 <p align="center">
 <img width="400" height="400" alt="blog michimono" src="https://github.com/user-attachments/assets/70613624-6e20-4854-9060-d3c0cfc9d432" />
 </p>
 
-Hooray, everything is working! But that's just the essentials. When you're ready to go deeper, jump into the next section.
+At the bottom you will see a section where all orphaned widgets are placed together. Before continuing, we recommend you delete them by going to the `Layout` tab in the left-hand side. Just delete all widgets inside the `Cleanup` section.
+
+Hooray, everything is working! But that's just the essentials. When you're ready to dig deeper, jump into the next section.
 
 <p align="center">
   <span><b>← [[Home]]</b>
