@@ -49,7 +49,7 @@ my-blog/                        # Root of your scaffolded project
 ├── package.json                   
 ├── package-lock.json              
 ├── src/                        # Source files you edit, all your work goes in this folder
-│   ├── index.xml               # index.xml is the entry point of your template
+│   ├── index.html              # index.html is the entry point of your template
 │   ├── data.json               # data.json will contain static data values
 │   ├── input.css               # input.css will contain custom styles
 │   └── views/                  # The views folder contains your reusable HTML partials
