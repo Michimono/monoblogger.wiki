@@ -1,12 +1,5 @@
 [[Getting Started]]
-
 <details open>
 <summary>The Basics</summary>
-
-<div>
-
-[[Views]]
-
-</div>
-
+&nbsp;&nbsp;&nbsp;&nbsp;[[Views]]
 </details>
