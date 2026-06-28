@@ -1,11 +1,3 @@
-## Introduction
-
-Monoblogger is a framework for building custom Blogger (Blogspot) templates with a modern developer workflow. Instead of editing one large XML file by hand, you work with smaller and more modular views. It also plugs in by default TailwindCSS to streamline your styling, and helps you maintain your blog, or even translate it more easily, using a JSON file for static values.
-
-Once everything is put together, a single `npm run build` step compiles everything into `dist/index.xml` file, ready to upload as your blog theme.
-
-## Quickstart
-
 ### Prerequisites
 
 Before creating your first Monoblogger application, make sure that your local machine has [npm](https://docs.npmjs.com/) and [node](https://nodejs.org/en) installed. In addition, we recommend that you use an IDE like [Visual Studio Code](https://code.visualstudio.com/) to simplify development, benefit from syntax highlighting and debugging tools, and improve your overall development experience.
@@ -89,4 +81,3 @@ Hooray, everything is working! But that's just the essentials. When you're ready
   &nbsp;&nbsp;·&nbsp;&nbsp;
  <b>[[Views]] →</b></span>
 </p>
-
