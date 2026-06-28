@@ -149,3 +149,11 @@ For example:
 ```
 
 This keeps the main template easy to read while allowing individual sections to be developed independently.
+
+---
+
+<p align="center">
+  <span><b>← [[Getting Started]]</b>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+ <b>[[...]] →</b></span>
+</p>
